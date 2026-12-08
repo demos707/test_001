@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zamonaviy va sifatli xizmatlar uchun landing page.">
+    <title>Nova — Zamonaviy yechimlar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header" id="top">
+        <nav class="navbar container" aria-label="Asosiy navigatsiya">
+            <a class="logo" href="#top" aria-label="Nova bosh sahifa">nova<span>.</span></a>
+
+            <button class="menu-toggle" type="button" aria-label="Menyuni ochish"
+                    aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#top">Bosh sahifa</a></li>
+                <li><a href="#about">Biz haqimizda</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+            <a class="button button-small nav-cta" href="#contact">Bog'lanish</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> Yangi imkoniyatlar shu yerdan boshlanadi</p>
+                    <h1 id="hero-title">G'oyalaringizni <span>haqiqiy natijaga</span> aylantiring.</h1>
+                    <p class="hero-description">
+                        Maqsadlaringizga yetishingiz uchun zamonaviy, qulay va samarali yechimlar.
+                        Birgalikda katta ishlarni amalga oshiramiz.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button" href="#contact">Boshlash <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="#about">Batafsil ma'lumot <span aria-hidden="true">↘</span></a>
+                    </div>
+                    <div class="hero-note">
+                        <span class="note-line"></span>
+                        <p>Oddiy g'oyadan ajoyib natijagacha.</p>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-label="Dizayn dekorativ kompozitsiyasi">
+                    <div class="visual-glow"></div>
+                    <div class="visual-card main-card">
+                        <div class="card-top"><span class="card-dot"></span><span class="card-dot"></span><span class="card-dot"></span></div>
+                        <div class="card-label">SIZNING KEYINGI QADAMINGIZ</div>
+                        <div class="visual-heading">Think.<br><span>Create.</span><br>Grow.</div>
+                        <div class="progress-row"><span>Rivojlanish</span><strong>92%</strong></div>
+                        <div class="progress-track"><span></span></div>
+                    </div>
+                    <div class="floating-badge badge-one"><span>✦</span> Yangi fikrlar</div>
+                    <div class="floating-badge badge-two"><span>↗</span> Katta natijalar</div>
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#about" aria-label="Pastga o'tish"><span></span> PASTGA</a>
+        </section>
+
+        <section class="about section" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">BIZ HAQIMIZDA</p>
+                    <h2 id="about-title">Yaxshi g'oya — <span>kuchli boshlanish.</span></h2>
+                </div>
+                <div class="about-grid">
+                    <p class="about-lead">
+                        Biz har bir loyihaga yangicha nigoh bilan qaraymiz. Maqsadimiz —
+                        murakkab jarayonlarni sodda, tushunarli va foydali yechimlarga aylantirish.
+                    </p>
+                    <div class="about-details">
+                        <p>
+                            Sifat, ijodkorlik va ishonch bizning asosiy qadriyatlarimiz.
+                            Har bir detalga e'tibor berib, siz kutgan natijadan ham yaxshiroq
+                            tajriba yaratishga intilamiz.
+                        </p>
+                        <a class="text-link dark-link" href="#contact">Biz bilan ishlang <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <span class="feature-number">01</span>
+                        <div class="feature-icon" aria-hidden="true">✳</div>
+                        <h3>Ijodiy yondashuv</h3>
+                        <p>Har bir vazifa uchun o'ziga xos va puxta o'ylangan yechim.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-number">02</span>
+                        <div class="feature-icon" aria-hidden="true">⌁</div>
+                        <h3>Qulay tajriba</h3>
+                        <p>Foydalanish oson bo'lgan sodda va tushunarli jarayonlar.</p>
+                    </article>
+                    <article class="feature-card">
+                        <span class="feature-number">03</span>
+                        <div class="feature-icon" aria-hidden="true">↗</div>
+                        <h3>Barqaror natija</h3>
+                        <p>Maqsadga yo'naltirilgan, sifatli va ishonchli ish.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-copy">
+                    <p class="eyebrow">ALOQA</p>
+                    <h2 id="contact-title">Keling, keyingi <span>qadamni</span> birga qo'yamiz.</h2>
+                    <p>Taklifingiz yoki savolingiz bormi? Quyidagi forma orqali bizga xabar yuboring.</p>
+                    <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span>↗</span></a>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <label for="name">Ismingiz</label>
+                    <input id="name" name="name" type="text" placeholder="Ismingizni kiriting" required>
+
+                    <label for="email">Elektron pochta</label>
+                    <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+                    <label for="message">Xabaringiz</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Loyihangiz haqida yozing..." required></textarea>
+
+                    <button class="button form-button" type="submit">Xabar yuborish <span aria-hidden="true">→</span></button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    <p class="form-hint">Namuna forma: yuborish bosilganda pochta dasturingiz ochiladi.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo footer-logo" href="#top">nova<span>.</span></a>
+            <p>© <span id="current-year"></span> Nova. Barcha huquqlar himoyalangan.</p>
+            <a class="back-to-top" href="#top">Yuqoriga ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,783 @@
+/* =========================
+   1. Asosiy sozlamalar
+   ========================= */
+:root {
+    --color-bg: #f7f8fc;
+    --color-surface: #ffffff;
+    --color-text: #171923;
+    --color-muted: #686d7c;
+    --color-primary: #6758e8;
+    --color-primary-dark: #5142d0;
+    --color-border: #e8e9f1;
+    --font-main: "Inter", Arial, sans-serif;
+    --container-width: 1160px;
+    --radius-large: 28px;
+    --shadow-card: 0 24px 70px rgba(34, 30, 92, 0.14);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    min-width: 320px;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+    width: min(var(--container-width), calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.section {
+    padding: 112px 0;
+}
+
+/* =========================
+   2. Header va navigatsiya
+   ========================= */
+.site-header {
+    position: sticky;
+    z-index: 20;
+    top: 0;
+    border-bottom: 1px solid rgba(232, 233, 241, 0.8);
+    background: rgba(247, 248, 252, 0.88);
+    backdrop-filter: blur(16px);
+}
+
+.navbar,
+.nav-links,
+.hero-actions,
+.footer-inner {
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    min-height: 82px;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--color-primary);
+}
+
+.nav-links {
+    gap: 38px;
+    margin-left: auto;
+    list-style: none;
+}
+
+.nav-links a,
+.back-to-top {
+    color: var(--color-muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.back-to-top:hover {
+    color: var(--color-primary);
+}
+
+.button {
+    display: inline-flex;
+    min-height: 56px;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 0 25px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--color-primary);
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    background: var(--color-primary-dark);
+    box-shadow: 0 10px 24px rgba(103, 88, 232, 0.25);
+}
+
+.button-small {
+    min-height: 44px;
+    padding-inline: 19px;
+    font-size: 12px;
+}
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-surface);
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    margin: 4px auto;
+    border-radius: 2px;
+    background: var(--color-text);
+}
+
+/* =========================
+   3. Hero bo'limi
+   ========================= */
+.hero {
+    position: relative;
+    display: flex;
+    min-height: 690px;
+    align-items: center;
+    overflow: hidden;
+    padding-top: 90px;
+    padding-bottom: 120px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.eyebrow-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    box-shadow: 0 0 0 5px rgba(103, 88, 232, 0.12);
+}
+
+.hero h1 {
+    max-width: 650px;
+    margin-top: 24px;
+    font-size: clamp(44px, 5.5vw, 70px);
+    font-weight: 800;
+    letter-spacing: -4px;
+    line-height: 1.08;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.contact-copy h2 span {
+    color: var(--color-primary);
+}
+
+.hero-description {
+    max-width: 510px;
+    margin-top: 24px;
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero-actions {
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 34px;
+}
+
+.text-link {
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.text-link span {
+    margin-left: 7px;
+    color: var(--color-primary);
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 66px;
+}
+
+.note-line {
+    width: 32px;
+    height: 1px;
+    background: #c9c6f6;
+}
+
+.hero-note p {
+    color: #9295a2;
+    font-size: 11px;
+}
+
+.hero-visual {
+    position: relative;
+    display: grid;
+    min-height: 460px;
+    place-items: center;
+}
+
+.visual-glow {
+    position: absolute;
+    width: 390px;
+    height: 390px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(130, 117, 255, 0.24), rgba(130, 117, 255, 0));
+    filter: blur(10px);
+}
+
+.main-card {
+    position: relative;
+    z-index: 2;
+    width: min(350px, 82%);
+    min-height: 365px;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 24px;
+    background: linear-gradient(145deg, #fff, #f1f0ff);
+    box-shadow: var(--shadow-card);
+    transform: rotate(-5deg);
+}
+
+.card-top {
+    display: flex;
+    gap: 6px;
+}
+
+.card-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #d5d2f8;
+}
+
+.card-label {
+    margin-top: 50px;
+    color: #8a86b7;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.visual-heading {
+    margin-top: 12px;
+    font-size: 49px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    line-height: 1.08;
+}
+
+.visual-heading span {
+    color: var(--color-primary);
+}
+
+.progress-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+    color: var(--color-muted);
+    font-size: 10px;
+}
+
+.progress-row strong {
+    color: var(--color-primary);
+}
+
+.progress-track {
+    height: 6px;
+    margin-top: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #e5e3fa;
+}
+
+.progress-track span {
+    display: block;
+    width: 92%;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--color-primary);
+}
+
+.floating-badge {
+    position: absolute;
+    z-index: 3;
+    padding: 13px 17px;
+    border: 1px solid rgba(232, 233, 241, 0.8);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(34, 30, 92, 0.1);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.floating-badge span {
+    margin-right: 7px;
+    color: var(--color-primary);
+    font-size: 16px;
+}
+
+.badge-one {
+    top: 72px;
+    right: 4px;
+    transform: rotate(5deg);
+}
+
+.badge-two {
+    bottom: 66px;
+    left: 0;
+    transform: rotate(4deg);
+}
+
+.visual-orbit {
+    position: absolute;
+    width: 440px;
+    height: 220px;
+    border: 1px solid rgba(103, 88, 232, 0.13);
+    border-radius: 50%;
+    transform: rotate(-32deg);
+}
+
+.orbit-two {
+    width: 490px;
+    height: 270px;
+    transform: rotate(42deg);
+}
+
+.scroll-cue {
+    position: absolute;
+    right: 50%;
+    bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #9a9baa;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    transform: translateX(50%);
+}
+
+.scroll-cue span {
+    width: 1px;
+    height: 24px;
+    background: var(--color-primary);
+}
+
+/* =========================
+   4. About us bo'limi
+   ========================= */
+.about {
+    background: var(--color-surface);
+}
+
+.section-heading h2,
+.contact-copy h2 {
+    max-width: 650px;
+    margin-top: 17px;
+    font-size: clamp(34px, 4.5vw, 52px);
+    font-weight: 800;
+    letter-spacing: -2.5px;
+    line-height: 1.15;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 90px;
+    margin-top: 44px;
+}
+
+.about-lead {
+    max-width: 570px;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.about-details p {
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.dark-link {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 76px;
+}
+
+.feature-card {
+    position: relative;
+    min-height: 235px;
+    padding: 27px;
+    border: 1px solid var(--color-border);
+    border-radius: 18px;
+    background: #fff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(34, 30, 92, 0.07);
+}
+
+.feature-number {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    color: #b7b8c4;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.feature-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    place-items: center;
+    border-radius: 14px;
+    background: #f0efff;
+    color: var(--color-primary);
+    font-size: 24px;
+}
+
+.feature-card h3 {
+    margin-top: 27px;
+    font-size: 16px;
+}
+
+.feature-card p {
+    margin-top: 9px;
+    color: var(--color-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================
+   5. Contact bo'limi
+   ========================= */
+.contact {
+    background: #f0efff;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    align-items: start;
+    gap: 100px;
+}
+
+.contact-copy h2 {
+    max-width: 520px;
+}
+
+.contact-copy > p:not(.eyebrow) {
+    max-width: 430px;
+    margin-top: 22px;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.contact-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 35px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.contact-email span {
+    color: var(--color-primary);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 18px 55px rgba(34, 30, 92, 0.07);
+}
+
+.contact-form label {
+    margin-bottom: 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 14px 15px;
+    border: 1px solid var(--color-border);
+    border-radius: 9px;
+    outline: none;
+    background: #fbfbfe;
+    color: var(--color-text);
+    font-size: 12px;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(103, 88, 232, 0.1);
+}
+
+.form-button {
+    width: 100%;
+}
+
+.form-status {
+    min-height: 20px;
+    margin-top: 12px;
+    color: #3c8a63;
+    font-size: 12px;
+}
+
+.form-hint {
+    color: #9698a5;
+    font-size: 10px;
+}
+
+/* =========================
+   6. Footer
+   ========================= */
+.site-footer {
+    padding: 27px 0;
+    background: #171923;
+    color: #fff;
+}
+
+.footer-inner {
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.footer-logo {
+    font-size: 25px;
+}
+
+.footer-inner p {
+    color: #a6a8b4;
+    font-size: 11px;
+}
+
+.back-to-top {
+    color: #fff;
+    font-size: 11px;
+}
+
+/* =========================
+   7. Moslashuvchan dizayn
+   ========================= */
+@media (max-width: 900px) {
+    .section {
+        padding: 85px 0;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr 0.85fr;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2.5px;
+    }
+
+    .hero-visual {
+        transform: scale(0.85);
+    }
+
+    .about-grid,
+    .contact-grid {
+        gap: 45px;
+    }
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: min(100% - 36px, var(--container-width));
+    }
+
+    .navbar {
+        min-height: 72px;
+        gap: 14px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 71px;
+        right: 18px;
+        left: 18px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px;
+        border: 1px solid var(--color-border);
+        border-radius: 14px;
+        background: #fff;
+        box-shadow: 0 18px 35px rgba(34, 30, 92, 0.1);
+    }
+
+    .nav-links.is-open {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding-top: 70px;
+        padding-bottom: 90px;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid {
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 12vw, 60px);
+    }
+
+    .hero-visual {
+        min-height: 390px;
+        margin-top: 10px;
+        transform: scale(0.9);
+    }
+
+    .hero-note {
+        margin-top: 40px;
+    }
+
+    .scroll-cue {
+        display: none;
+    }
+
+    .about-grid {
+        gap: 22px;
+    }
+
+    .about-lead {
+        font-size: 18px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+        margin-top: 45px;
+    }
+
+    .feature-card {
+        min-height: 205px;
+    }
+
+    .contact-grid {
+        gap: 42px;
+    }
+
+    .contact-form {
+        padding: 24px;
+    }
+
+    .footer-inner {
+        flex-wrap: wrap;
+    }
+
+    .footer-inner p {
+        order: 3;
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
